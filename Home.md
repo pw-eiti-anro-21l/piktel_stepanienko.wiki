@@ -2,6 +2,6 @@
 - Bartłomiej Piktel
 - Karol Stepanienko
 
-## Information about using the package:
+## Zadania:
 - [Launch wiki](Launch)
 
