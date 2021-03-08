@@ -3,4 +3,4 @@
 - Karol Stepanienko
 
 ## Zadania:
-- [LAB1 ](https://github.com/pw-eiti-anro-21l/piktel_stepanienko/wiki/Lab-1:-Wprowadzenie-do-ROS-2)
+- [LAB1 ](Lab-1:-Wprowadzenie-do-ROS-2)
