@@ -1,5 +1,5 @@
 ## Uruchomienie systemu:
-- ### Używając pliku roslaunch:
+### Używając pliku roslaunch:
 ```
 ros2 launch turtle_manipulation move_turtle.py
 ```
@@ -8,5 +8,7 @@ ros2 launch turtle_manipulation move_turtle.py
 ros2 run turtlesim turtlesim_node
 ros2 run turtle_manipulation move --ros-args --params-file config/params.yaml
 ```
+## Zawartość pakietu:
+
 ## Home wiki page:
 - [Home](Home)
