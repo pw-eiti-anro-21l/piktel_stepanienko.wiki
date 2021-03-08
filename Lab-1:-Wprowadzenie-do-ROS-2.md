@@ -17,6 +17,7 @@ ros2 run turtle_manipulation move --ros-args --params-file config/params.yaml
 - [Screen](Screen)
 
 ## Schemat pakietu:
+[[images/LAB1/LAB1_schemat.png]]
 
 ## Główna strona wiki:
 - [Home](Home)
