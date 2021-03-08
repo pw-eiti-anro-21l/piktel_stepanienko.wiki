@@ -10,5 +10,5 @@ ros2 run turtle_manipulation move --ros-args --params-file config/params.yaml
 ```
 ## Zawartość pakietu:
 
-## Home wiki page:
+## Główna strona wiki:
 - [Home](Home)
