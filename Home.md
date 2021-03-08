@@ -3,5 +3,5 @@
 - Karol Stepanienko
 
 ## Zadania:
-- [Launch wiki](Launch)
+- [LAB 1](Launch)
 
