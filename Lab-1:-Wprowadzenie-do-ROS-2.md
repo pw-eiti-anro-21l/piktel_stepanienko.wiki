@@ -11,6 +11,8 @@ ros2 run turtlesim turtlesim_node
 ros2 run turtle_manipulation move --ros-args --params-file config/params.yaml
 ```
 
+***
+
 ## Schemat systemu:
 [[images/LAB1/LAB1_schemat.png]]
 
