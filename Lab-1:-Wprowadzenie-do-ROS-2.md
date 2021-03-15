@@ -11,13 +11,20 @@ ros2 run turtlesim turtlesim_node
 ros2 run turtle_manipulation move --ros-args --params-file config/params.yaml
 ```
 
-## Zawartość pakietu:
-- [GetSpeed](GetSpeed)
-- [Constants](Constants)
-- [Screen](Screen)
-
 ## Schemat pakietu:
 [[images/LAB1/LAB1_schemat.png]]
 
-## Główna strona wiki:
+## Opis węzłów:
+* węzeł Move:
+
+    Węzeł odpowiedzialny za sterowanie żółwiem przy pomocy klawiszy zdefiniowanych w pliku konfiguracyjnym (params.yaml).
+    Węzeł Move publikuje polecenia ruchu w temacie /cmd_vel żółwia /turtle1.
+
+   Pliki źródłowe:
+    * move.py: definicja węzła wraz z kodem odpowiedzialnym za publikację poleceń ruchu
+    * Constants.py: klasa zawierająca stałe pozwalające na skalowanie prędkości żółwia
+    * GetSpeed.py: klasa odpowiedzialna za wyznaczanie prędkości ruchu w odpowiedzi na zdarzenie naciśnięcia klawisza
+    * Screen.py: klasa od przechwytywania klawiszy naciskanych przez użytkownika oraz wyświetlania informacji w oknie terminala
+
+## Strona główna:
 - [Home](Home)
