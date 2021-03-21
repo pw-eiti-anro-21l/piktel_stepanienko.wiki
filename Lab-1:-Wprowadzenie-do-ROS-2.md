@@ -26,7 +26,7 @@ ros2 run turtle_manipulation move --ros-args --params-file config/params.yaml
     * move.py: definicja węzła wraz z kodem odpowiedzialnym za publikację poleceń ruchu
     * Constants.py: klasa zawierająca stałe pozwalające na skalowanie prędkości żółwia
     * GetSpeed.py: klasa odpowiedzialna za wyznaczanie prędkości ruchu w odpowiedzi na zdarzenie naciśnięcia klawisza
-    * Screen.py: klasa od przechwytywania klawiszy naciskanych przez użytkownika oraz wyświetlania informacji w oknie terminala
+    * Screen.py: klasa od przechwytywania klawiszy naciskanych przez użytkownika oraz wyświetlania informacji w oknie terminala. Sprawdza także czy zarezerwowany klawisz 'q' nie został użyty w pliku konfiguracyjnym.
 
 ## Strona główna:
 - [Home](Home)
