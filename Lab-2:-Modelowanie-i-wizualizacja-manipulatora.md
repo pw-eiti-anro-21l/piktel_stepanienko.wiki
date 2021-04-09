@@ -24,5 +24,21 @@
 * `joints.yaml` - plik konfiguracyjny wczytywany do pliku urdf. Zawiera parametry stawów w notacji DH.
 * `sizes.yaml` - plik konfiguracyjny wczytywany do pliku urdf. Zawiera parametry opisujące rozmiary ogniw robota.
 
+## Testy:
+* ### Wykresy ruchu stawów:
+  Wykres wartości przesunięć złącz w czasie pozwala sprawdzić czy model robota porusza się tak jak oczekiwano.
+  
+  * Złącze przesuwne łączące element 1 i 2:
+  [[images/LAB2/LAB2_joint1_2.png]]
+  * Złącze obrotowe (rotacyjne) łączące element 2 i 3:
+  [[images/LAB2/LAB2_joint2_3.png]]
+  * Złącze obrotowe (rotacyjne) łączące element 3 i narzędzie:
+  [[images/LAB2/LAB2_joint3_tool.png]]
+
+* ### Wnioski:
+  * Można zauważyć, że pełen okres ruchu stawów o zakresie <-1; 1> wynosi około 7 sekund. Złącze pierwsze porusza się szybciej, z okresem około 2 sekund. Dzieje się tak ponieważ operuje ono w mniejszym zakresie od <0.2; 0.8>.
+  * Można także zauważyć niewielką niedokładność i okresowe wychodzenie złacza pierwszego poniżej ustalonej granicy ruchu. W zależności od funkcji, celu czy środowiska otaczającego robota, może to być zjawisko niebezpieczne.
+  * Zastosowano wykresy piłokształtne, ponieważ są proste do wygenerowania.
+
 ## Strona główna:
 - [Home](Home)
