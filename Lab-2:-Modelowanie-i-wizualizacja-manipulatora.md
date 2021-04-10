@@ -1,13 +1,23 @@
 ## Uruchomienie systemu:
 
-1. Uruchomienie węzła poruszającego stawami:
-  ```
-  ros2 launch urdf_l2 state_pub.launch.py 
-  ```
-2. Uruchomienie węzła publikującego na temacie tf (z którego rviz2 pobiera dane do wizualizacji) oraz samego rviz2:
+* Uruchomienie wizualizacji (rviz2 + robot_state_publisher):
   ```
   ros2 launch urdf_l2 manip.launch.py 
   ```
+* Uruchomienie węzła poruszającego stawami (joint state publisher):
+  ```
+  ros2 launch urdf_l2 state_pub.launch.py 
+  ```
+
+## Konfiguracja:
+
+Parametry robota pobierane są z serwera parametrów. Do zmiany konfiguracji robota służy plik `joints.yaml`, w którym można zmienić układ stawów robota
+posługując się notacją DH. Dodatkowo parametr *fixed_joints* pozwala na zablokowanie stawów.
+
+Rozmiary poszczególnych członów robota wczytywane są z pliku `sizes.yaml`. Człony *el1-3* są walcami opisanymi promieniem podstawy *r* i wysokością *l*.
+Narzędzie jest prostopadłościanem o podstawie kwadratu o boku *aa* oraz wysokości *l*.
+
+[[images/LAB2/manip.png]]
 
 ***
 
