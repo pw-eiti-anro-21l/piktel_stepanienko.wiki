@@ -17,7 +17,9 @@ posługując się notacją DH. Dodatkowo parametr *fixed_joints* pozwala na zabl
 Rozmiary poszczególnych członów robota wczytywane są z pliku `sizes.yaml`. Człony *el1-3* są walcami opisanymi promieniem podstawy *r* i wysokością *l*.
 Narzędzie jest prostopadłościanem o podstawie kwadratu o boku *aa* oraz wysokości *l*.
 
+<p align=center>
 [[images/LAB2/manip.png]]
+</p>
 
 ***
 
