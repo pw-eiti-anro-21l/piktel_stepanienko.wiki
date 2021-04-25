@@ -38,6 +38,18 @@ Pliki odpowiadające za model robota (zmodyfikowany system z laboratorium 2):
 * `joints.yaml`, `links.yaml` - pliki konfiguracyjne robota
 
 ## Testy:
+### Testy wykazały poprawne działanie obu węzłów:
+* NONKDL_DKIN - niekorzystajacego z KDL. Wykonuje analityczne operacje matematyczne, polegające na odpowiednim mnożeniu macierzy rotacji i przesunięcia.
+* KDL_DKIN - korzystajacy z KDL. Tworzy łańcuch kinematyczny i wykorzystuje rekursywny solwer kinematyki prostej do wyznaczenia położenia końcówki robota.
+### Na zrzucie ekranu, pozycje węzłów:
+* NONKDL_DKIN - cienkie, dłuższe osie układu kartezjańskiego.
+* KDL_DKIN - grube, krótsze osie układu kartezjańskiego.
+<p align=center>
+[[images/LAB3/KDL_NONKDL.png]]
+</p>
+<!-- <p align=center>
+<video src="/images/LAB3/KDL_NONKDL.mp4" width="576" height="324" controls preload></video>
+</p> -->
 
 ## Strona główna:
 - [Home](Home)
