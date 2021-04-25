@@ -52,9 +52,10 @@ Poniżej wykresy pozycji dla obliczeń węzła kdl i nonkdl:
 
 <p align=center>
 [[images/LAB3/kdl_nonkdl_graph.png]]
+[[images/LAB3/LAB3_robot_gif.gif]]
 </p>
 
-Obliczone pozycje przez większość czasu pokrywają się, na początku widać pewne przesunięcie pozycji obliczanej przez węzeł kdl. Może to wynikać z wolniejszych wyliczeń przez węzeł kdl, a różnica jest wyraźniejsza przez niewystarczającą wydajność maszyny wirtualnej, na której wykonywane były testy.
+Obliczone pozycje przez większość czasu pokrywają się, na początku widać pewne przesunięcie pozycji obliczanej przez węzeł kdl. Może to wynikać z wolniejszych wyliczeń węzeła kdl, a różnica jest wyraźniejsza przez niewystarczającą wydajność maszyny wirtualnej, na której wykonywane były testy.
 
 <!-- <p align=center>
 <video src="/images/LAB3/KDL_NONKDL.mp4" width="576" height="324" controls preload></video>
