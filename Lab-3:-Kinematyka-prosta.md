@@ -47,6 +47,15 @@ Pliki odpowiadające za model robota (zmodyfikowany system z laboratorium 2):
 <p align=center>
 [[images/LAB3/KDL_NONKDL.png]]
 </p>
+
+Poniżej wykresy pozycji dla obliczeń węzła kdl i nonkdl:
+
+<p align=center>
+[[images/LAB3/kdl_nonkdl_graph.png]]
+</p>
+
+Obliczone pozycje przez większość czasu pokrywają się, na początku widać pewne przesunięcie pozycji obliczanej przez węzeł kdl. Może to wynikać z wolniejszych wyliczeń przez węzeł kdl, a różnica jest wyraźniejsza przez niewystarczającą wydajność maszyny wirtualnej, na której wykonywane były testy.
+
 <!-- <p align=center>
 <video src="/images/LAB3/KDL_NONKDL.mp4" width="576" height="324" controls preload></video>
 </p> -->
