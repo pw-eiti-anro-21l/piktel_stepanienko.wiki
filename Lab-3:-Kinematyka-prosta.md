@@ -41,25 +41,22 @@ Pliki odpowiadające za model robota (zmodyfikowany system z laboratorium 2):
 ### Testy wykazały poprawne działanie obu węzłów:
 * NONKDL_DKIN - niekorzystajacego z KDL. Wykonuje analityczne operacje matematyczne, polegające na odpowiednim mnożeniu macierzy rotacji i przesunięcia.
 * KDL_DKIN - korzystajacy z KDL. Tworzy łańcuch kinematyczny i wykorzystuje rekursywny solwer kinematyki prostej do wyznaczenia położenia końcówki robota.
-### Na zrzucie ekranu, pozycje węzłów:
+### Na zrzucie ekranu i gifie, pozycje węzłów:
 * NONKDL_DKIN - cienkie, dłuższe osie układu kartezjańskiego.
 * KDL_DKIN - grube, krótsze osie układu kartezjańskiego.
 <p align=center>
+[[images/LAB3/LAB3_robot_gif.gif]]
 [[images/LAB3/KDL_NONKDL.png]]
 </p>
 
-Poniżej wykresy pozycji dla obliczeń węzła kdl i nonkdl:
+### Poniżej wykresy pozycji dla obliczeń węzła kdl i nonkdl:
 
 <p align=center>
 [[images/LAB3/kdl_nonkdl_graph.png]]
-[[images/LAB3/LAB3_robot_gif.gif]]
 </p>
 
-Obliczone pozycje przez większość czasu pokrywają się, na początku widać pewne przesunięcie pozycji obliczanej przez węzeł kdl. Może to wynikać z wolniejszych wyliczeń węzeła kdl, a różnica jest wyraźniejsza przez niewystarczającą wydajność maszyny wirtualnej, na której wykonywane były testy.
+Na początku widać pewne przesunięcie pozycji obliczanej przez węzeł kdl, jednak obliczone pozycje przez większość czasu pokrywają się. Przesunięcie może wynikać z wolniejszych wyliczeń węzła kdl, a różnica jest wyraźniejsza przez niewystarczającą wydajność maszyny wirtualnej, na której wykonywane były testy.
 
-<!-- <p align=center>
-<video src="/images/LAB3/KDL_NONKDL.mp4" width="576" height="324" controls preload></video>
-</p> -->
 
 ## Strona główna:
 - [Home](Home)
