@@ -40,7 +40,7 @@ Pliki odpowiadające za model robota (zmodyfikowany system z laboratorium 2):
 ## Testy:
 ### Testy wykazały poprawne działanie obu węzłów:
 * NONKDL_DKIN - niekorzystającego z KDL. Wykonuje analityczne operacje matematyczne, polegające na odpowiednim mnożeniu macierzy rotacji i przesunięcia.
-* KDL_DKIN - korzystający z KDL. Tworzy łańcuch kinematyczny i wykorzystuje rekursywny solwer kinematyki prostej do wyznaczenia położenia końcówki robota.
+* KDL_DKIN - korzystającego z KDL. Tworzy łańcuch kinematyczny i wykorzystuje rekursywny solwer kinematyki prostej do wyznaczenia położenia końcówki robota.
 ### Na zrzucie ekranu i gifie, pozycje węzłów:
 * NONKDL_DKIN - cienkie, dłuższe osie układu kartezjańskiego.
 * KDL_DKIN - grube, krótsze osie układu kartezjańskiego.
