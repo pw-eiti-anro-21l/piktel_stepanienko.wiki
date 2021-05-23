@@ -50,6 +50,16 @@ Węzeł ocmd odpowiada za wykonywanie określonego zestawu instrukcji interpolac
 [[images/LAB5/square.png]]
 </p>
 
+### Seria procedur pozwalajaca narysować elipsę w poziomie:
+<p align=center>
+[[images/LAB5/h_ellipse.png]]
+</p>
+
+### Seria procedur pozwalajaca narysować elipsę w pionie:
+<p align=center>
+[[images/LAB5/v_ellipse.png]]
+</p>
+
 
 ## Strona główna:
 - [Home](Home)
