@@ -60,6 +60,15 @@ Węzeł ocmd odpowiada za wykonywanie określonego zestawu instrukcji interpolac
 [[images/LAB5/v_ellipse.png]]
 </p>
 
+### Kwadrat - pozycjainterpolowana i obliczona przez węzeł non_kdl (PZK):
+<p align=center>
+[[images/LAB5/non_kdl/square.png]]
+</p>
+
+### Elipsa pozioma - pozycja interpolowana i obliczona przez węzeł non_kdl (PZK):
+<p align=center>
+[[images/LAB5/non_kdl/v_ellipse.png]]
+</p>
 
 ## Strona główna:
 - [Home](Home)
