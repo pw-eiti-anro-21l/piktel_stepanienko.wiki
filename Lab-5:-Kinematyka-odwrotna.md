@@ -44,6 +44,11 @@ Węzeł ocmd odpowiada za wykonywanie określonego zestawu instrukcji interpolac
 * `oint_client.py` - definicja klienta pozwalającego na komunikację z serwisem oint
 * `XYZ_RPY.py` - pomocniczy program zamieniający parametry DH robota na notację odpowiednią dla KDL
 
+## Pokaz ruchu końcówki zakreślającej kwadrat:
+<p align=center>
+[[images/LAB5/square.gif]]
+</p>
+
 # Testy:
 ### Seria procedur pozwalajaca narysować kwadrat:
 <p align=center>
