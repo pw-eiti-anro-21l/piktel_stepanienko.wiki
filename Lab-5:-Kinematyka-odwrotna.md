@@ -25,4 +25,25 @@ Obsługiwane figury to:
   - `v_ellipse` - elipsa pionowa
   - `all` - wszystkie figury w powyższej kolejności
 
+## Schemat systemu:
+<p align=center>
+[[images/LAB5/structure.png]]
+</p>
+
+Węzeł ocmd odpowiada za wykonywanie określonego zestawu instrukcji interpolacji położenia, w celu nakreślenia żądanej figury końcówką robota. Wynik interpolacji jest publikowany na temacie /oint_pose, który jest subskrybowany przez węzeł ikin wykonujący obliczenia kinematyki odwrotnej. Po obliczeniu pozycji stawów, węzeł ikin publikuje na temacie /joints_states. Dane te zostają wysłane do RVIZ, gdzie symulowany jest ruch robota.
+
+
+### Opis plików źródłowych:
+* `ikin.py` - definicja węzła ikin, który wykonuje obliczenia kinematyki odwrotnej
+* `init_pub.py` - pomocniczy węzeł odpowiadający za zadanie początkowej pozycji przy uruchamianiu systemu jint
+* `jint_control_srv.py` - definicja węzła jint oraz serwisu odpowiadającego za komunikację z nim
+* `jint_client.py` - definicja klienta pozwalającego na komunikację z serwisem jint
+* `markers.py` - pomocniczy węzeł odpowiadająca za wyliczanie pozycji markerów
+* `ocmd.py` - definicja węzła automatyzującego zadawanie kolejnych położeń oint. Wywołuje serię poleceń interpolacji, dzięki którym końcówka robota zakreśla żądane figury.
+* `oint_control_srv.py` - definicja węzła oint oraz serwisu odpowiadającego za komunikację z nim
+* `oint_client.py` - definicja klienta pozwalającego na komunikację z serwisem oint
+* `XYZ_RPY.py` - pomocniczy program zamieniający parametry DH robota na notację odpowiednią dla KDL
+
+
+
 
